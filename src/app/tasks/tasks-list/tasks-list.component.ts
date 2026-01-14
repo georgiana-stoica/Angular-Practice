@@ -1,6 +1,7 @@
 import {Component, computed, inject, signal} from '@angular/core';
 import {TaskItemComponent} from './task-item/task-item.component';
 import {TasksService} from '../tasks.service';
+import {TasksServiceToken} from '../../../main';
 
 @Component({
   selector: 'app-tasks-list',
@@ -13,7 +14,7 @@ import {TasksService} from '../tasks.service';
 })
 export class TasksListComponent {
   selectedFilter = signal<string>('all');
-  private taskService = inject(TasksService);
+  private taskService = inject(TasksServiceToken);
   tasks = computed(() => {
     switch (this.selectedFilter()) {
       case 'open':
