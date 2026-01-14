@@ -6,11 +6,11 @@ import {FormsModule} from '@angular/forms';
   imports: [
     FormsModule
   ],
-  templateUrl: './new-task.html',
-  styleUrl: './new-task.css',
+  templateUrl: './new-task.component.html',
+  styleUrl: './new-task.component.css',
   standalone: true
 })
-export class NewTask {
+export class NewTaskComponent {
   private formEl = viewChild<ElementRef<HTMLFormElement>>('form');
 
   onAddTask(title: string, description: string) {

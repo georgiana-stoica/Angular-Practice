@@ -5,11 +5,11 @@ import {FormsModule} from '@angular/forms';
 @Component({
   selector: 'app-task-item',
   imports: [FormsModule],
-  templateUrl: './task-item.html',
-  styleUrl: './task-item.css',
+  templateUrl: './task-item.component.html',
+  styleUrl: './task-item.component.css',
   standalone: true
 })
-export class TaskItem {
+export class TaskItemComponent {
   task = input.required<Task>();
   taskStatus = computed(() => {
     switch (this.task().status) {

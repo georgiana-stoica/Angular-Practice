@@ -1,16 +1,16 @@
 import {Component, signal} from '@angular/core';
-import {TaskItem} from './task-item/task-item';
+import {TaskItemComponent} from './task-item/task-item.component';
 
 @Component({
   selector: 'app-tasks-list',
   imports: [
-    TaskItem
+    TaskItemComponent
   ],
-  templateUrl: './tasks-list.html',
-  styleUrl: './tasks-list.css',
+  templateUrl: './tasks-list.component.html',
+  styleUrl: './tasks-list.component.css',
   standalone: true
 })
-export class TasksList {
+export class TasksListComponent {
   selectedFilter = signal<string>('all');
   tasks = [];
 
